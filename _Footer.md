@@ -1,0 +1,1 @@
+Daníel Þór Ingólfsson - Verksmiðja 2 - Tölvubraut - Tækniskólinn
